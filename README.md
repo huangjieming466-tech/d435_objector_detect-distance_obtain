@@ -263,7 +263,7 @@ $$r = \frac{d_{depth}}{d_{mono}}, \quad X_{depth} = X_{mono} \cdot r, \quad Y_{d
 | `fusion_distance_mm` | 匹配的融合帧距离 |
 | `depth_weight_from_est` | 对应融合权重 $w$ |
 
----
+---555
 
 ## 参数说明
 
