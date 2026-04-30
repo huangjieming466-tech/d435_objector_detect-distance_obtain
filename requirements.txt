@@ -1,0 +1,21 @@
+# 深度学习框架
+torch>=2.0.0
+torchvision>=0.15.0
+
+# 物体检测
+ultralytics>=8.0.0
+
+# 图像处理
+opencv-python>=4.5.0
+numpy>=1.20.0
+
+# RealSense相机支持
+pyrealsense2>=2.50.0
+
+# ROS2 Python
+rclpy>=0.0.0
+sensor-msgs>=0.0.0
+
+# 可选：加速推理
+# onnx>=1.12.0
+# onnxruntime>=1.13.0

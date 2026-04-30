@@ -1,0 +1,33 @@
+[1.670s] Invoking command in '/home/hjj/ros2_D435_project/project_ws/src/d435_detector': PYTHONPATH=/home/hjj/ros2_D435_project/project_ws/build/d435_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hjj/ros2_D435_project/project_ws/install/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/d435_detector build --build-base /home/hjj/ros2_D435_project/project_ws/build/d435_detector/build install --record /home/hjj/ros2_D435_project/project_ws/build/d435_detector/install.log --single-version-externally-managed install_data
+[2.078s] running egg_info
+[2.079s] writing ../../build/d435_detector/d435_detector.egg-info/PKG-INFO
+[2.079s] writing dependency_links to ../../build/d435_detector/d435_detector.egg-info/dependency_links.txt
+[2.079s] writing entry points to ../../build/d435_detector/d435_detector.egg-info/entry_points.txt
+[2.080s] writing requirements to ../../build/d435_detector/d435_detector.egg-info/requires.txt
+[2.080s] writing top-level names to ../../build/d435_detector/d435_detector.egg-info/top_level.txt
+[2.086s] reading manifest file '../../build/d435_detector/d435_detector.egg-info/SOURCES.txt'
+[2.091s] writing manifest file '../../build/d435_detector/d435_detector.egg-info/SOURCES.txt'
+[2.092s] running build
+[2.092s] running build_py
+[2.092s] copying d435_detector/object_detector_mono.py -> /home/hjj/ros2_D435_project/project_ws/build/d435_detector/build/lib/d435_detector
+[2.093s] copying d435_detector/object_detector.py -> /home/hjj/ros2_D435_project/project_ws/build/d435_detector/build/lib/d435_detector
+[2.097s] copying d435_detector/concentric_detector.py -> /home/hjj/ros2_D435_project/project_ws/build/d435_detector/build/lib/d435_detector
+[2.099s] running install
+[2.099s] running install_lib
+[2.101s] copying /home/hjj/ros2_D435_project/project_ws/build/d435_detector/build/lib/d435_detector/object_detector_mono.py -> /home/hjj/ros2_D435_project/project_ws/install/lib/python3.10/site-packages/d435_detector
+[2.101s] copying /home/hjj/ros2_D435_project/project_ws/build/d435_detector/build/lib/d435_detector/object_detector.py -> /home/hjj/ros2_D435_project/project_ws/install/lib/python3.10/site-packages/d435_detector
+[2.103s] copying /home/hjj/ros2_D435_project/project_ws/build/d435_detector/build/lib/d435_detector/concentric_detector.py -> /home/hjj/ros2_D435_project/project_ws/install/lib/python3.10/site-packages/d435_detector
+[2.105s] byte-compiling /home/hjj/ros2_D435_project/project_ws/install/lib/python3.10/site-packages/d435_detector/object_detector_mono.py to object_detector_mono.cpython-310.pyc
+[2.115s] byte-compiling /home/hjj/ros2_D435_project/project_ws/install/lib/python3.10/site-packages/d435_detector/object_detector.py to object_detector.cpython-310.pyc
+[2.129s] byte-compiling /home/hjj/ros2_D435_project/project_ws/install/lib/python3.10/site-packages/d435_detector/concentric_detector.py to concentric_detector.cpython-310.pyc
+[2.142s] running install_data
+[2.143s] running install_egg_info
+[2.148s] removing '/home/hjj/ros2_D435_project/project_ws/install/lib/python3.10/site-packages/d435_detector-0.0.1-py3.10.egg-info' (and everything under it)
+[2.152s] Copying ../../build/d435_detector/d435_detector.egg-info to /home/hjj/ros2_D435_project/project_ws/install/lib/python3.10/site-packages/d435_detector-0.0.1-py3.10.egg-info
+[2.155s] running install_scripts
+[2.192s] Installing concentric_detector_node script to /home/hjj/ros2_D435_project/project_ws/install/lib/d435_detector
+[2.193s] Installing d435_detector_mono_node script to /home/hjj/ros2_D435_project/project_ws/install/lib/d435_detector
+[2.193s] Installing d435_detector_node script to /home/hjj/ros2_D435_project/project_ws/install/lib/d435_detector
+[2.193s] Installing depth_verify_node script to /home/hjj/ros2_D435_project/project_ws/install/lib/d435_detector
+[2.194s] writing list of installed files to '/home/hjj/ros2_D435_project/project_ws/build/d435_detector/install.log'
+[2.276s] Invoked command in '/home/hjj/ros2_D435_project/project_ws/src/d435_detector' returned '0': PYTHONPATH=/home/hjj/ros2_D435_project/project_ws/build/d435_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hjj/ros2_D435_project/project_ws/install/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/d435_detector build --build-base /home/hjj/ros2_D435_project/project_ws/build/d435_detector/build install --record /home/hjj/ros2_D435_project/project_ws/build/d435_detector/install.log --single-version-externally-managed install_data

@@ -1,0 +1,3 @@
+source;share/d435_detector/hook/pythonpath.ps1
+source;share/d435_detector/hook/pythonpath.dsv
+source;share/d435_detector/hook/pythonpath.sh

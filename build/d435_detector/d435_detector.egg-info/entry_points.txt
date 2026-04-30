@@ -1,0 +1,8 @@
+[console_scripts]
+concentric_detector_node = d435_detector.concentric_detector:main
+d435_detector_fusion_node = d435_detector.object_detector_fusion:main
+d435_detector_fusion_standalone_node = d435_detector.object_detector_fusion_standalone:main
+d435_detector_mono_node = d435_detector.object_detector_mono:main
+d435_detector_node = d435_detector.object_detector:main
+depth_verify_node = d435_detector.depth_verify:main
+

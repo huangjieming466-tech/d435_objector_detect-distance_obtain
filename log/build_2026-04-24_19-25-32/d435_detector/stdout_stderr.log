@@ -1,0 +1,32 @@
+running egg_info
+writing ../../build/d435_detector/d435_detector.egg-info/PKG-INFO
+writing dependency_links to ../../build/d435_detector/d435_detector.egg-info/dependency_links.txt
+writing entry points to ../../build/d435_detector/d435_detector.egg-info/entry_points.txt
+writing requirements to ../../build/d435_detector/d435_detector.egg-info/requires.txt
+writing top-level names to ../../build/d435_detector/d435_detector.egg-info/top_level.txt
+reading manifest file '../../build/d435_detector/d435_detector.egg-info/SOURCES.txt'
+writing manifest file '../../build/d435_detector/d435_detector.egg-info/SOURCES.txt'
+running build
+running build_py
+copying d435_detector/object_detector_mono.py -> /home/hjj/ros2_D435_project/project_ws/build/d435_detector/build/lib/d435_detector
+copying d435_detector/object_detector.py -> /home/hjj/ros2_D435_project/project_ws/build/d435_detector/build/lib/d435_detector
+copying d435_detector/object_detector_fusion.py -> /home/hjj/ros2_D435_project/project_ws/build/d435_detector/build/lib/d435_detector
+running install
+running install_lib
+copying /home/hjj/ros2_D435_project/project_ws/build/d435_detector/build/lib/d435_detector/object_detector_mono.py -> /home/hjj/ros2_D435_project/project_ws/install/lib/python3.10/site-packages/d435_detector
+copying /home/hjj/ros2_D435_project/project_ws/build/d435_detector/build/lib/d435_detector/object_detector.py -> /home/hjj/ros2_D435_project/project_ws/install/lib/python3.10/site-packages/d435_detector
+copying /home/hjj/ros2_D435_project/project_ws/build/d435_detector/build/lib/d435_detector/object_detector_fusion.py -> /home/hjj/ros2_D435_project/project_ws/install/lib/python3.10/site-packages/d435_detector
+byte-compiling /home/hjj/ros2_D435_project/project_ws/install/lib/python3.10/site-packages/d435_detector/object_detector_mono.py to object_detector_mono.cpython-310.pyc
+byte-compiling /home/hjj/ros2_D435_project/project_ws/install/lib/python3.10/site-packages/d435_detector/object_detector.py to object_detector.cpython-310.pyc
+byte-compiling /home/hjj/ros2_D435_project/project_ws/install/lib/python3.10/site-packages/d435_detector/object_detector_fusion.py to object_detector_fusion.cpython-310.pyc
+running install_data
+running install_egg_info
+removing '/home/hjj/ros2_D435_project/project_ws/install/lib/python3.10/site-packages/d435_detector-0.0.1-py3.10.egg-info' (and everything under it)
+Copying ../../build/d435_detector/d435_detector.egg-info to /home/hjj/ros2_D435_project/project_ws/install/lib/python3.10/site-packages/d435_detector-0.0.1-py3.10.egg-info
+running install_scripts
+Installing concentric_detector_node script to /home/hjj/ros2_D435_project/project_ws/install/lib/d435_detector
+Installing d435_detector_fusion_node script to /home/hjj/ros2_D435_project/project_ws/install/lib/d435_detector
+Installing d435_detector_mono_node script to /home/hjj/ros2_D435_project/project_ws/install/lib/d435_detector
+Installing d435_detector_node script to /home/hjj/ros2_D435_project/project_ws/install/lib/d435_detector
+Installing depth_verify_node script to /home/hjj/ros2_D435_project/project_ws/install/lib/d435_detector
+writing list of installed files to '/home/hjj/ros2_D435_project/project_ws/build/d435_detector/install.log'
